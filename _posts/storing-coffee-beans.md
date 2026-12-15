@@ -1,5 +1,6 @@
 ---
 title: "Storing Coffee Beans"
+excerpt: "Learn how to store coffee beans, whether to grind ahead, and what to know about keeping beans in the freezer or fridge."
 coverImage: "/assets/blog/storing-beans.png"
 date: "2026-10-18"
 author:
