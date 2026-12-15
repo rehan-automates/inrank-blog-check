@@ -18,7 +18,7 @@ export default async function PostPage({ params }: Params) {
         {post.date} by {post.author.name}
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="cover" src={asset(post.coverImage)} alt={`Cover image for ${post.title}`} />
+      <img className="cover" src={asset(post.coverImage)} alt={`Cover image for ${post.title}`} width="800" height="450" />
       <div dangerouslySetInnerHTML={{ __html: content }} />
     </article>
   );
