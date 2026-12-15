@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About us",
+  title: "About Harbor Lane Coffee | Rehan Automates",
 };
 
 export default function About() {
