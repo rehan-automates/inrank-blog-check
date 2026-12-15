@@ -1,5 +1,6 @@
 ---
 title: "Storing Coffee Beans"
+excerpt: "Learn how to store coffee beans away from air, light, heat and moisture, whether to grind ahead, and what to know about the freezer and fridge."
 coverImage: "/assets/blog/storing-beans.png"
 date: "2026-10-18"
 author:
