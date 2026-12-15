@@ -14,7 +14,7 @@ export default function About() {
         Today we roast twice a week and sell to a handful of cafes along the waterfront, plus anyone who orders online.
       </p>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={asset("/assets/blog/roastery.png")} width={640} height={360} />
+      <img src={asset("/assets/blog/roastery.png")} width={640} height={360} alt="Roastery" />
       <p>
         Every bag carries its roast date. We would rather sell you less coffee that is fresh than more coffee that is
         stale, so we roast to order and ship within two days.
