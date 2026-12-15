@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const metadata = { title: "Coffee Brewing Notes and Guides | Harbor Lane Coffee", description: "Explore coffee brewing guides, bean storage advice, roast comparisons, cold brew instructions, and espresso basics." };
+export const metadata = { title: "Coffee Brewing Notes and Guides | Harbor Lane Coffee", description: "Explore coffee brewing guides, bean storage advice, roast comparisons, cold brew instructions, and espresso basics.", alternates: { canonical: "https://rehan-automates.github.io/inrank-blog-check/" } };
 import { getAllPosts } from "@/lib/api";
 
 export default function Index() {
