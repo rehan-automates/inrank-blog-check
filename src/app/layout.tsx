@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: SITE_NAME,
-  description: "Fresh roasted coffee from a small roastery by the harbour, and a blog about brewing it well at home.",
+  description: "Learn about Harbor Lane Coffee and the people behind its brewing notes.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
