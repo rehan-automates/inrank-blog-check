@@ -1,0 +1,9 @@
+body { font-family: Georgia, serif; max-width: 760px; margin: 0 auto; padding: 0 20px; color: #2b2118; background: #fbf8f3; line-height: 1.65; }
+.site-header { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; border-bottom: 1px solid #e6dccf; }
+.site-header nav a { margin-left: 18px; color: #6b4a2b; }
+.brand { font-weight: bold; font-size: 1.2rem; color: #2b2118; text-decoration: none; }
+.post-list article { padding: 20px 0; border-bottom: 1px solid #eee3d6; }
+.post-list h2 a { color: #2b2118; }
+.cover { width: 100%; height: auto; border-radius: 8px; }
+.site-footer { margin: 48px 0 24px; color: #7a6a5a; font-size: 0.9rem; }
+.date { color: #8a7766; font-size: 0.9rem; }
