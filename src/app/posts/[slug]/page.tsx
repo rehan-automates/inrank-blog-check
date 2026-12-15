@@ -30,6 +30,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: `${post.title} | ${SITE_NAME}`,
     description: post.excerpt,
+    alternates: {
+      canonical: `https://rehan-automates.github.io/inrank-blog-check/posts/${slug}/`,
+    },
   };
 }
 
