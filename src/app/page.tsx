@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/api";
 
+export const metadata = { title: "Coffee Brewing Notes and Guides | Rehan Automates" };
+
 export default function Index() {
   const posts = getAllPosts();
   return (
