@@ -1,4 +1,6 @@
 import Link from "next/link";
+
+export const metadata = { title: "Coffee Brewing Notes and Guides | Harbor Lane Coffee" };
 import { getAllPosts } from "@/lib/api";
 
 export default function Index() {
