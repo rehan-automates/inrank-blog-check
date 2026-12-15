@@ -4,6 +4,7 @@ import { asset } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Harbor Lane Coffee",
   description: "Learn about Harbor Lane Coffee and the topics covered on this site.",
+  alternates: { canonical: "https://rehan-automates.github.io/inrank-blog-check/about/" },
 };
 
 export default function About() {
