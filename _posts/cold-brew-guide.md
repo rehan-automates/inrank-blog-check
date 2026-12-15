@@ -1,5 +1,5 @@
 ---
-title: "The Complete Beginner's Guide to Making Smooth, Low Acid Cold Brew Coffee Concentrate at Home Without Any Special Equipment"
+title: "Beginner's Guide to Cold Brew Coffee"
 excerpt: "Cold brew."
 coverImage: "/assets/blog/cold-brew.png"
 date: "2026-09-27"
