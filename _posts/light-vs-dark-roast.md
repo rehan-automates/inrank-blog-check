@@ -1,5 +1,5 @@
 ---
-title: "Light vs Dark Roast: What Actually Changes"
+title: "Light vs Dark Roast: What Changes"
 excerpt: "Roast level changes flavour, body and acidity far more than caffeine. Here is what happens inside the bean as it roasts, and how to choose."
 coverImage: "/assets/blog/roast-levels.png"
 date: "2026-10-05"
